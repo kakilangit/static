@@ -1,11 +1,11 @@
-# .hausmeister/config: read by agents and hooks with `git config -f .hausmeister/config <key>`.
+# .hausmeister/config: read by agents and hooks with `hausmeister project explain <project>`.
 # Keys and defaults: core/config.md in the agentic-engineering package.
 [repo]
-	tier = production
-	default-branch = main
-	push-default-branch = true
+tier = "production"
+default-branch = "main"
+push-default-branch = true
 [identity]
-	name = kakilangit
-	email = dev@rttf.dev
+name = "kakilangit"
+email = "dev@rttf.dev"
 [deploy]
-	trigger = push:main
+trigger = ["push:main"]
